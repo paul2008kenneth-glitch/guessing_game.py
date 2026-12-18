@@ -4,8 +4,26 @@ from random import randint
 guess = randint(1, 10)
 counter = 1
 trials = 3
+count = 1
+trial = 3
+passkey = 'Kenneth'
+authenticated = False
 
 print("Welcome to DESNEY guessing game")
+while count <= trial:
+	print("enter your  general login password")
+	passwd=input(" enter your password")
+	if passwd == passkey :
+		print("welcome")
+		authenticated=True
+		break
+	else :
+		print("incorrect password")
+		count += 1
+if authenticated== True :
+	('welcome')
+else :
+	exit()
 print("To achieve maximum experience, follow the instructions carefully")
 print("Pick any number of your choice between 1 - 10")
 
